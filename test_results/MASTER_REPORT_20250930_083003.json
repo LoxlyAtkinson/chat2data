@@ -1,0 +1,87 @@
+{
+  "timestamp": "2025-09-30T08:30:03.309797",
+  "total_tests": 2,
+  "results": [
+    {
+      "test_name": "Homepage Complete Journey",
+      "timestamp": "2025-09-30T08:29:28.592436",
+      "steps": [
+        {
+          "step": "Navigate to homepage",
+          "passed": true
+        },
+        {
+          "step": "Verify title 'Chat2Data'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Data Sources'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Learning Mode'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Chat'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Settings'",
+          "passed": true
+        },
+        {
+          "step": "Verify feature card 'Data Sources'",
+          "passed": true
+        },
+        {
+          "step": "Verify feature card 'Learning Mode'",
+          "passed": true
+        },
+        {
+          "step": "Verify feature card 'Chat Interface'",
+          "passed": true
+        },
+        {
+          "step": "Verify system status visible",
+          "passed": true
+        }
+      ],
+      "passed": 10,
+      "failed": 0
+    },
+    {
+      "test_name": "Data Sources Complete Journey",
+      "timestamp": "2025-09-30T08:29:34.202017",
+      "steps": [
+        {
+          "step": "Navigate to Data Sources",
+          "passed": true
+        },
+        {
+          "step": "Verify 'Data Scans' tab",
+          "passed": true
+        },
+        {
+          "step": "Verify 'Selected Data' tab",
+          "passed": true
+        },
+        {
+          "step": "Enter folder path",
+          "passed": true
+        },
+        {
+          "step": "Click Scan Now button",
+          "passed": true
+        },
+        {
+          "step": "Scan completed with results",
+          "passed": false
+        }
+      ],
+      "passed": 5,
+      "failed": 1,
+      "critical_issues": []
+    }
+  ]
+}

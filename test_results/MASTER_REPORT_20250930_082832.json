@@ -1,0 +1,93 @@
+{
+  "timestamp": "2025-09-30T08:28:32.327046",
+  "total_tests": 2,
+  "results": [
+    {
+      "test_name": "Homepage Complete Journey",
+      "timestamp": "2025-09-30T08:27:33.084014",
+      "steps": [
+        {
+          "step": "Navigate to homepage",
+          "passed": true
+        },
+        {
+          "step": "Verify title 'Chat2Data'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Data Sources'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Learning Mode'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Chat'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Settings'",
+          "passed": true
+        },
+        {
+          "step": "Verify feature card 'Data Sources'",
+          "passed": true
+        },
+        {
+          "step": "Verify feature card 'Learning Mode'",
+          "passed": true
+        },
+        {
+          "step": "Verify feature card 'Chat Interface'",
+          "passed": true
+        },
+        {
+          "step": "Verify system status visible",
+          "passed": true
+        }
+      ],
+      "passed": 10,
+      "failed": 0
+    },
+    {
+      "test_name": "Data Sources Complete Journey",
+      "timestamp": "2025-09-30T08:27:48.455441",
+      "steps": [
+        {
+          "step": "Navigate to Data Sources",
+          "passed": true
+        },
+        {
+          "step": "Verify 'Browse Folder' tab",
+          "passed": false
+        },
+        {
+          "step": "Verify 'Selected Data' tab",
+          "passed": true
+        },
+        {
+          "step": "Enter folder path",
+          "passed": true
+        },
+        {
+          "step": "Click Scan button",
+          "passed": true
+        },
+        {
+          "step": "Verify progress indicator",
+          "passed": false
+        },
+        {
+          "step": "Scan completed with results",
+          "passed": false
+        }
+      ],
+      "passed": 4,
+      "failed": 3,
+      "critical_issues": [
+        "Missing progress indicator during scan"
+      ]
+    }
+  ]
+}

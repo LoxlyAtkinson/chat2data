@@ -1,0 +1,13 @@
+{
+  "test_scenario": "Data Sources - Folder Scanning",
+  "description": "No progress indicator visible during folder scan",
+  "severity": "medium",
+  "user_impact": "User doesn't know if scan is running",
+  "file_location": "pages/1_Data_Sources.py",
+  "fix_applied": "Need to add: with st.spinner('Scanning folder...'): ...",
+  "lessons_learned": [
+    "Always provide visual feedback for operations >1 second"
+  ],
+  "prevention": "Add to checklist: All async operations have progress indicators",
+  "error_id": "ERR-20250930-082802"
+}

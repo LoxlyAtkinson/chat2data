@@ -1,0 +1,39 @@
+{
+  "test_name": "Data Sources Complete Journey",
+  "timestamp": "2025-09-30T08:27:48.455441",
+  "steps": [
+    {
+      "step": "Navigate to Data Sources",
+      "passed": true
+    },
+    {
+      "step": "Verify 'Browse Folder' tab",
+      "passed": false
+    },
+    {
+      "step": "Verify 'Selected Data' tab",
+      "passed": true
+    },
+    {
+      "step": "Enter folder path",
+      "passed": true
+    },
+    {
+      "step": "Click Scan button",
+      "passed": true
+    },
+    {
+      "step": "Verify progress indicator",
+      "passed": false
+    },
+    {
+      "step": "Scan completed with results",
+      "passed": false
+    }
+  ],
+  "passed": 4,
+  "failed": 3,
+  "critical_issues": [
+    "Missing progress indicator during scan"
+  ]
+}

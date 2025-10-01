@@ -1,0 +1,58 @@
+# Requirements for Chat2Data Comprehensive Testing Suite
+#
+# Install with: pip install -r requirements_testing.txt
+#
+# These are the dependencies needed to run the comprehensive_mcp_test.py script
+
+# ==================== MCP SDK ====================
+# Python MCP SDK for connecting to MCP servers
+mcp>=0.1.0
+
+# ==================== Data & Database ====================
+# SQLite database handling (usually included in Python)
+# Pandas for data verification
+pandas>=2.0.0
+
+# ==================== Streamlit (for UI testing) ====================
+streamlit>=1.28.0
+
+# ==================== Vanna.ai ====================
+# Core Vanna package with all integrations
+vanna[chromadb,openai]>=0.3.0
+
+# Alternative: Install specific Vanna components
+# vanna>=0.3.0
+# chromadb>=0.4.0
+# openai>=1.0.0
+
+# ==================== Optional: Enhanced Features ====================
+# For OCR on screenshots (optional)
+# pytesseract>=0.3.10
+# Pillow>=10.0.0
+
+# For clipboard support in UI (optional)
+# pyperclip>=1.8.2
+
+# ==================== Testing & Development ====================
+# Pytest for additional testing (optional)
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
+
+# ==================== Notes ====================
+#
+# Prerequisites NOT in this file (install separately):
+# 1. Docker - Required for Sequential Thinking MCP
+#    Download: https://www.docker.com/products/docker-desktop
+#
+# 2. Node.js/npm - Required for Playwright MCP
+#    Download: https://nodejs.org/
+#
+# 3. Playwright MCP - Install via npm
+#    Run: npx -y playwright-mcp
+#
+# Verify installation:
+#   docker ps                    # Should show Docker running
+#   npx --version                # Should show npm version
+#   python -c "import mcp"       # Should not error
+#   python -c "import pandas"    # Should not error
+#   python -c "import streamlit" # Should not error

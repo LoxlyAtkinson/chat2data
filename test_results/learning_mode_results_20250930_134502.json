@@ -1,0 +1,33 @@
+{
+  "test_name": "Learning Mode Complete Journey",
+  "timestamp": "2025-09-30T13:44:50.652977",
+  "steps": [
+    {
+      "step": "Navigate to Learning Mode",
+      "passed": true
+    },
+    {
+      "step": "Verify page header",
+      "passed": true
+    },
+    {
+      "step": "Verify 'Schema Teaching' tab",
+      "passed": true
+    },
+    {
+      "step": "Verify 'Relationships' tab",
+      "passed": true
+    },
+    {
+      "step": "Verify 'Query Feedback' tab",
+      "passed": true
+    },
+    {
+      "step": "Verify 'Business Rules' tab",
+      "passed": true
+    }
+  ],
+  "passed": 6,
+  "failed": 0,
+  "critical_issues": []
+}

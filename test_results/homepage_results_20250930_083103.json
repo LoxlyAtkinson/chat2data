@@ -1,0 +1,48 @@
+{
+  "test_name": "Homepage Complete Journey",
+  "timestamp": "2025-09-30T08:30:55.916616",
+  "steps": [
+    {
+      "step": "Navigate to homepage",
+      "passed": true
+    },
+    {
+      "step": "Verify title 'Chat2Data'",
+      "passed": true
+    },
+    {
+      "step": "Verify navigation 'Data Sources'",
+      "passed": true
+    },
+    {
+      "step": "Verify navigation 'Learning Mode'",
+      "passed": true
+    },
+    {
+      "step": "Verify navigation 'Chat'",
+      "passed": true
+    },
+    {
+      "step": "Verify navigation 'Settings'",
+      "passed": true
+    },
+    {
+      "step": "Verify feature card 'Data Sources'",
+      "passed": true
+    },
+    {
+      "step": "Verify feature card 'Learning Mode'",
+      "passed": true
+    },
+    {
+      "step": "Verify feature card 'Chat Interface'",
+      "passed": true
+    },
+    {
+      "step": "Verify system status visible",
+      "passed": true
+    }
+  ],
+  "passed": 10,
+  "failed": 0
+}

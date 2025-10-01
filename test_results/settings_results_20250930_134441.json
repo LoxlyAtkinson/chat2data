@@ -1,0 +1,33 @@
+{
+  "test_name": "Settings Complete Journey",
+  "timestamp": "2025-09-30T13:44:32.568585",
+  "steps": [
+    {
+      "step": "Navigate to Settings",
+      "passed": true
+    },
+    {
+      "step": "Verify 'LLM Provider' tab",
+      "passed": true
+    },
+    {
+      "step": "Verify 'Database' tab",
+      "passed": true
+    },
+    {
+      "step": "Verify 'Advanced' tab",
+      "passed": true
+    },
+    {
+      "step": "Verify provider dropdown",
+      "passed": true
+    },
+    {
+      "step": "Verify API key input field",
+      "passed": true
+    }
+  ],
+  "passed": 6,
+  "failed": 0,
+  "critical_issues": []
+}

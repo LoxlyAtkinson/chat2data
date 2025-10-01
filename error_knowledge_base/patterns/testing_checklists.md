@@ -1,0 +1,1 @@
+- [ ] Add to checklist: All async operations have progress indicators

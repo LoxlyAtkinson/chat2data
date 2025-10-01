@@ -1,0 +1,14 @@
+streamlit>=1.28.0
+pandas>=2.0.0
+plotly>=5.18.0
+vanna[chromadb,openai,postgres]>=0.3.0
+
+# Optional database drivers (uncomment as needed)
+# psycopg2-binary>=2.9.0  # PostgreSQL
+# PyMySQL>=1.1.0  # MySQL
+# snowflake-connector-python>=3.0.0  # Snowflake
+# google-cloud-bigquery>=3.11.0  # BigQuery
+
+# Optional LLM providers
+# anthropic>=0.18.0  # For Claude models
+# langchain>=0.1.0  # For additional LLM support

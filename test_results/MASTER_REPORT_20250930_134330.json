@@ -1,0 +1,182 @@
+{
+  "timestamp": "2025-09-30T13:43:30.453251",
+  "total_tests": 5,
+  "results": [
+    {
+      "test_name": "Homepage Complete Journey",
+      "timestamp": "2025-09-30T13:42:32.971880",
+      "steps": [
+        {
+          "step": "Navigate to homepage",
+          "passed": true
+        },
+        {
+          "step": "Verify title 'Chat2Data'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Data Sources'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Learning Mode'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Chat'",
+          "passed": true
+        },
+        {
+          "step": "Verify navigation 'Settings'",
+          "passed": true
+        },
+        {
+          "step": "Verify feature card 'Data Sources'",
+          "passed": true
+        },
+        {
+          "step": "Verify feature card 'Learning Mode'",
+          "passed": true
+        },
+        {
+          "step": "Verify feature card 'Chat Interface'",
+          "passed": true
+        },
+        {
+          "step": "Verify system status visible",
+          "passed": true
+        }
+      ],
+      "passed": 10,
+      "failed": 0
+    },
+    {
+      "test_name": "Data Sources Complete Journey",
+      "timestamp": "2025-09-30T13:42:46.066632",
+      "steps": [
+        {
+          "step": "Navigate to Data Sources",
+          "passed": true
+        },
+        {
+          "step": "Verify 'Data Scans' tab",
+          "passed": true
+        },
+        {
+          "step": "Verify 'Selected Data' tab",
+          "passed": true
+        },
+        {
+          "step": "Enter folder path",
+          "passed": true
+        },
+        {
+          "step": "Click Scan Now button",
+          "passed": true
+        },
+        {
+          "step": "Scan completed with results",
+          "passed": true
+        },
+        {
+          "step": "Verify file displayed",
+          "passed": true
+        }
+      ],
+      "passed": 7,
+      "failed": 0,
+      "critical_issues": []
+    },
+    {
+      "test_name": "Settings Complete Journey",
+      "timestamp": "2025-09-30T13:43:00.830372",
+      "steps": [
+        {
+          "step": "Navigate to Settings",
+          "passed": true
+        },
+        {
+          "step": "Verify 'LLM Provider' tab",
+          "passed": true
+        },
+        {
+          "step": "Verify 'Database' tab",
+          "passed": true
+        },
+        {
+          "step": "Verify 'Advanced' tab",
+          "passed": true
+        },
+        {
+          "step": "Verify provider dropdown",
+          "passed": true
+        },
+        {
+          "step": "Verify API key input field",
+          "passed": true
+        }
+      ],
+      "passed": 6,
+      "failed": 0,
+      "critical_issues": []
+    },
+    {
+      "test_name": "Chat Complete Journey",
+      "timestamp": "2025-09-30T13:43:09.644654",
+      "steps": [
+        {
+          "step": "Navigate to Chat",
+          "passed": true
+        },
+        {
+          "step": "Verify chat header text",
+          "passed": false
+        },
+        {
+          "step": "Verify message input field",
+          "passed": false
+        },
+        {
+          "step": "Verify system status section",
+          "passed": true
+        }
+      ],
+      "passed": 2,
+      "failed": 2,
+      "critical_issues": []
+    },
+    {
+      "test_name": "Learning Mode Complete Journey",
+      "timestamp": "2025-09-30T13:43:20.597669",
+      "steps": [
+        {
+          "step": "Navigate to Learning Mode",
+          "passed": true
+        },
+        {
+          "step": "Verify page header",
+          "passed": true
+        },
+        {
+          "step": "Verify 'Schema Teaching' tab",
+          "passed": true
+        },
+        {
+          "step": "Verify 'Relationships' tab",
+          "passed": true
+        },
+        {
+          "step": "Verify 'Query Feedback' tab",
+          "passed": true
+        },
+        {
+          "step": "Verify 'Business Rules' tab",
+          "passed": true
+        }
+      ],
+      "passed": 6,
+      "failed": 0,
+      "critical_issues": []
+    }
+  ]
+}

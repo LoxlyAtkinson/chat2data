@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(streamlit run:*)",
+      "Bash(python:*)",
+      "Bash(where python)",
+      "Bash(C:Python313python.exe -m pip install streamlit pandas plotly \"vanna[chromadb,openai,postgres]\")",
+      "Bash(dir \"C:\\Users\\loxly\\Desktop\\Projects\\Loxly - Personal Projects\\Streamlit C2D Test\")",
+      "Read(//c/Users/loxly/Desktop/Projects/Loxly - Personal Projects/Chat2DB/src/DatabaseChatApp.Web/**)",
+      "Bash(cp:*)",
+      "Bash(dir pages)",
+      "Bash(docker:*)",
+      "Bash(mcp list:*)",
+      "Bash(dir:*)",
+      "Read(//c/Users/loxly/**)",
+      "Bash(findstr:*)",
+      "Bash(sqlite3:*)",
+      "Bash(if not exist screenshots mkdir screenshots)",
+      "Bash(taskkill:*)",
+      "Bash(timeout 10 bash -c 'while ! curl -s http://localhost:8502 > /dev/null; do sleep 1; done')",
+      "Bash(netstat:*)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(gh auth:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Chat2Data Natural Language Database Interface\n\nComplete Streamlit application for natural language to SQL conversion.\n\nFeatures:\n- Multi-LLM support (OpenAI, Anthropic, Ollama)\n- Natural language query interface\n- SQLite/PostgreSQL/MySQL database support\n- Query history with embeddings\n- DBISam database integration\n- Encrypted credential storage\n- Interactive chat interface with glass UI\n- Learning mode for training\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(gh repo create:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(git reset:*)",
+      "Bash(git remote remove:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

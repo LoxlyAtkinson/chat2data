@@ -1,0 +1,30 @@
+[theme]
+primaryColor = "#06b6d4"  # cyan-500
+backgroundColor = "#020617"  # slate-950
+secondaryBackgroundColor = "#0f172a"  # slate-900
+textColor = "#f1f5f9"  # slate-100
+font = "sans serif"
+
+[server]
+headless = true
+port = 8502
+enableCORS = false
+enableXsrfProtection = true
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+serverPort = 8502
+
+[client]
+showErrorDetails = true
+toolbarMode = "minimal"
+
+[runner]
+magicEnabled = true
+fastReruns = true
+
+[ui]
+hideTopBar = false
+hideSidebarNav = false
