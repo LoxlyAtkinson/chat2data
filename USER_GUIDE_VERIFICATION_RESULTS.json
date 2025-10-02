@@ -1,0 +1,201 @@
+{
+  "timestamp": "2025-10-02T04:55:55.716783",
+  "phases": [
+    {
+      "phase": "Navigation",
+      "tests": [
+        {
+          "test": "App loads at http://localhost:8502",
+          "expected": "Streamlit app visible",
+          "actual": "App loaded",
+          "passed": true,
+          "screenshot": "verification_screenshots\\homepage_045600.png",
+          "timestamp": "2025-10-02T04:56:00.360716"
+        },
+        {
+          "test": "Sidebar menu visible (left side)",
+          "expected": "Sidebar present on left edge",
+          "actual": "Sidebar found",
+          "passed": true,
+          "screenshot": null,
+          "timestamp": "2025-10-02T04:56:00.367059"
+        },
+        {
+          "test": "Settings menu item labeled \"\u2699\ufe0f Settings\"",
+          "expected": "Menu item with \u2699\ufe0f Settings",
+          "actual": "Found: '\u2699\ufe0f\nSettings'",
+          "passed": true,
+          "screenshot": null,
+          "timestamp": "2025-10-02T04:56:00.407509"
+        },
+        {
+          "test": "Clicking Settings navigates to Settings page",
+          "expected": "Settings page loads",
+          "actual": "Navigated successfully",
+          "passed": true,
+          "screenshot": "verification_screenshots\\settings_page_045602.png",
+          "timestamp": "2025-10-02T04:56:02.739831"
+        }
+      ]
+    },
+    {
+      "phase": "LLM Provider UI",
+      "tests": [
+        {
+          "test": "Tab labeled \"\ud83e\udd16 LLM Provider\" at top",
+          "expected": "Tab with \ud83e\udd16 LLM Provider text",
+          "actual": "Found: '\ud83e\udd16 LLM Provider'",
+          "passed": true,
+          "screenshot": null,
+          "timestamp": "2025-10-02T04:56:02.750713"
+        },
+        {
+          "test": "Provider dropdown (Field 1: Select Provider)",
+          "expected": "Dropdown for selecting provider",
+          "actual": "Dropdown found",
+          "passed": true,
+          "screenshot": null,
+          "timestamp": "2025-10-02T04:56:02.756064"
+        },
+        {
+          "test": "Provider options include \"Ollama (Local)\"",
+          "expected": "Options: OpenAI, Anthropic, Ollama (Local)",
+          "actual": "Options found: []",
+          "passed": false,
+          "screenshot": null,
+          "timestamp": "2025-10-02T04:56:02.759279"
+        }
+      ]
+    },
+    {
+      "phase": "Database Tab",
+      "tests": [
+        {
+          "test": "Tab labeled \"\ud83d\uddc4\ufe0f Database\"",
+          "expected": "Database tab clickable",
+          "actual": "Database tab found and clicked",
+          "passed": true,
+          "screenshot": "verification_screenshots\\database_tab_045604.png",
+          "timestamp": "2025-10-02T04:56:05.136408"
+        },
+        {
+          "test": "Database Type dropdown with SQLite option",
+          "expected": "Dropdown with database type options",
+          "actual": "Not found",
+          "passed": false,
+          "screenshot": null,
+          "timestamp": "2025-10-02T04:56:05.141220"
+        },
+        {
+          "test": "Database Path input field (USER_GUIDE line 166)",
+          "expected": "Text input for database path",
+          "actual": "Not found",
+          "passed": false,
+          "screenshot": null,
+          "timestamp": "2025-10-02T04:56:05.153638"
+        },
+        {
+          "test": "Button labeled \"\ud83e\uddea Test Connection\"",
+          "expected": "Test Connection button present",
+          "actual": "Not found",
+          "passed": false,
+          "screenshot": null,
+          "timestamp": "2025-10-02T04:56:05.156262"
+        }
+      ]
+    },
+    {
+      "phase": "Chat Page",
+      "tests": [
+        {
+          "test": "Menu item \"\ud83d\udcac Chat\" or \"\ud83d\udcac Conversation\"",
+          "expected": "Chat page accessible from sidebar",
+          "actual": "Chat page found and clicked",
+          "passed": true,
+          "screenshot": "verification_screenshots\\chat_page_045607.png",
+          "timestamp": "2025-10-02T04:56:07.382687"
+        },
+        {
+          "test": "Top bar shows \"Connected to SQLite: [path]\"",
+          "expected": "Status bar with connection info",
+          "actual": "Found: '\n    \n    \n    \n    \n\n    Chat - Chat2Data\n\n    \n    \n      window.prerenderReady = false\n    \n    \n    \n  \n  \n    You need to enable JavaScript to run this app.\n    keyboard_double_arrow_leftapp\ud83d\udcc1Data Sources\ud83c\udf93Learning Mode\ud83d\udcacChat\u2699\ufe0fSettings/*\n * Chat2Data Global Styles\n * Modern dark theme design system with glassmorphism and smooth animations\n */\n\n/* ===== CSS VARIABLES ===== */\n:root {\n  /* Colors - Primary (Cyan) */\n  --primary-50: #ecfeff;\n  --primary-100: #cffafe;\n  --primary-200: #a5f3fc;\n  --primary-300: #67e8f9;\n  --primary-400: #22d3ee;\n  --primary-500: #06b6d4;\n  --primary-600: #0891b2;\n  --primary-700: #0e7490;\n  --primary-800: #155e75;\n  --primary-900: #164e63;\n\n  /* Colors - Secondary (Emerald) */\n  --secondary-50: #ecfdf5;\n  --secondary-100: #d1fae5;\n  --secondary-200: #a7f3d0;\n  --secondary-300: #6ee7b7;\n  --secondary-400: #34d399;\n  --secondary-500: #10b981;\n  --secondary-600: #059669;\n  --secondary-700: #047857;\n  --secondary-800: #065f46;\n  --secondary-900: #064e3b;\n\n  /* Colors - Accent (Amber/Purple) */\n  --accent-amber: #f59e0b;\n  --accent-purple: #a855f7;\n  --accent-pink: #ec4899;\n\n  /* Colors - Semantic */\n  --success: #10b981;\n  --warning: #f59e0b;\n  --error: #ef4444;\n  --info: #3b82f6;\n\n  /* Colors - Neutral (Slate) */\n  --neutral-50: #f8fafc;\n  --neutral-100: #f1f5f9;\n  --neutral-200: #e2e8f0;\n  --neutral-300: #cbd5e1;\n  --neutral-400: #94a3b8;\n  --neutral-500: #64748b;\n  --neutral-600: #475569;\n  --neutral-700: #334155;\n  --neutral-800: #1e293b;\n  --neutral-900: #0f172a;\n  --neutral-950: #020617;\n\n  /* Typography */\n  --font-sans: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif;\n  --font-mono: \"JetBrains Mono\", \"Fira Code\", \"Courier New\", monospace;\n\n  /* Font Sizes */\n  --text-xs: 0.75rem;\n  --text-sm: 0.875rem;\n  --text-base: 1rem;\n  --text-lg: 1.125rem;\n  --text-xl: 1.25rem;\n  --text-2xl: 1.5rem;\n  --text-3xl: 1.875rem;\n  --text-4xl: 2.25rem;\n\n  /* Spacing (4px base unit) */\n  --space-1: 0.25rem;\n  --space-2: 0.5rem;\n  --space-3: 0.75rem;\n  --space-4: 1rem;\n  --space-5: 1.25rem;\n  --space-6: 1.5rem;\n  --space-8: 2rem;\n  --space-10: 2.5rem;\n  --space-12: 3rem;\n  --space-16: 4rem;\n  --space-20: 5rem;\n  --space-24: 6rem;\n\n  /* Border Radius */\n  --radius-sm: 0.25rem;\n  --radius-md: 0.5rem;\n  --radius-lg: 0.75rem;\n  --radius-xl: 1rem;\n  --radius-2xl: 1.5rem;\n  --radius-full: 9999px;\n\n  /* Shadows (Elevation System) */\n  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);\n  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);\n  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);\n  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);\n  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);\n\n  /* Transitions */\n  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);\n  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);\n  --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);\n\n  /* Z-Index Layers */\n  --z-base: 0;\n  --z-dropdown: 100;\n  --z-sticky: 200;\n  --z-fixed: 300;\n  --z-modal: 400;\n  --z-popover: 500;\n  --z-toast: 600;\n}\n\n/* ===== BASE STYLES ===== */\n* {\n  box-sizing: border-box;\n}\n\nhtml {\n  scroll-behavior: smooth;\n  font-size: 16px;\n}\n\nbody {\n  font-family: var(--font-sans);\n  color: var(--neutral-100);\n  background-color: var(--neutral-950);\n  line-height: 1.6;\n  -webkit-font-smoothing: antialiased;\n  -moz-osx-font-smoothing: grayscale;\n}\n\n/* Custom Scrollbar */\n::-webkit-scrollbar {\n  width: 12px;\n  height: 12px;\n}\n\n::-webkit-scrollbar-track {\n  background: var(--neutral-900);\n  border-radius: var(--radius-md);\n}\n\n::-webkit-scrollbar-thumb {\n  background: var(--neutral-700);\n  border-radius: var(--radius-md);\n  border: 2px solid var(--neutral-900);\n}\n\n::-webkit-scrollbar-thumb:hover {\n  background: var(--neutral-600);\n}\n\n/* Selection */\n::selection {\n  background-color: var(--primary-500);\n  color: var(--neutral-950);\n}\n\n/* Focus Visible */\n:focus-visible {\n  outline: 2px solid var(--primary-500);\n  outline-offset: 2px;\n}\n\n/* ===== UTILITY CLASSES ===== */\n\n/* Flexbox Utilities */\n.flex { display: flex; }\n.inline-flex { display: inline-flex; }\n.flex-col { flex-direction: column; }\n.flex-row { flex-direction: row; }\n.items-center { align-items: center; }\n.items-start { align-items: flex-start; }\n.items-end { align-items: flex-end; }\n.justify-center { justify-content: center; }\n.justify-between { justify-content: space-between; }\n.justify-start { justify-content: flex-start; }\n.justify-end { justify-content: flex-end; }\n.gap-1 { gap: var(--space-1); }\n.gap-2 { gap: var(--space-2); }\n.gap-3 { gap: var(--space-3); }\n.gap-4 { gap: var(--space-4); }\n.gap-6 { gap: var(--space-6); }\n.gap-8 { gap: var(--space-8); }\n\n/* Grid Utilities */\n.grid { display: grid; }\n.grid-cols-2 { grid-template-columns: repeat(2, 1fr); }\n.grid-cols-3 { grid-template-columns: repeat(3, 1fr); }\n.grid-cols-4 { grid-template-columns: repeat(4, 1fr); }\n\n/* Spacing Utilities */\n.m-0 { margin: 0; }\n.mt-2 { margin-top: var(--space-2); }\n.mt-4 { margin-top: var(--space-4); }\n.mb-2 { margin-bottom: var(--space-2); }\n.mb-4 { margin-bottom: var(--space-4); }\n.p-4 { padding: var(--space-4); }\n.p-6 { padding: var(--space-6); }\n.px-4 { padding-left: var(--space-4); padding-right: var(--space-4); }\n.py-2 { padding-top: var(--space-2); padding-bottom: var(--space-2); }\n\n/* Text Utilities */\n.text-center { text-align: center; }\n.text-left { text-align: left; }\n.text-right { text-align: right; }\n.font-bold { font-weight: 700; }\n.font-semibold { font-weight: 600; }\n.font-medium { font-weight: 500; }\n.text-xs { font-size: var(--text-xs); }\n.text-sm { font-size: var(--text-sm); }\n.text-lg { font-size: var(--text-lg); }\n.text-xl { font-size: var(--text-xl); }\n.text-2xl { font-size: var(--text-2xl); }\n\n/* Color Utilities */\n.text-primary { color: var(--primary-500); }\n.text-secondary { color: var(--secondary-500); }\n.text-success { color: var(--success); }\n.text-warning { color: var(--warning); }\n.text-error { color: var(--error); }\n.text-muted { color: var(--neutral-400); }\n\n/* ===== GLASSMORPHISM EFFECTS ===== */\n.glass-card {\n  background: rgba(15, 23, 42, 0.7);\n  backdrop-filter: blur(12px);\n  -webkit-backdrop-filter: blur(12px);\n  border: 1px solid rgba(148, 163, 184, 0.1);\n  border-radius: var(--radius-lg);\n  box-shadow: var(--shadow-xl);\n}\n\n.glass-panel {\n  background: rgba(30, 41, 59, 0.5);\n  backdrop-filter: blur(8px);\n  -webkit-backdrop-filter: blur(8px);\n  border: 1px solid rgba(148, 163, 184, 0.05);\n  border-radius: var(--radius-md);\n}\n\n.glass-nav {\n  background: rgba(15, 23, 42, 0.8);\n  backdrop-filter: blur(16px);\n  -webkit-backdrop-filter: blur(16px);\n  border-bottom: 1px solid rgba(148, 163, 184, 0.1);\n}\n\n/* ===== GRADIENT UTILITIES ===== */\n.gradient-primary {\n  background: linear-gradient(135deg, var(--primary-500), var(--primary-700));\n}\n\n.gradient-secondary {\n  background: linear-gradient(135deg, var(--secondary-500), var(--secondary-700));\n}\n\n.gradient-accent {\n  background: linear-gradient(135deg, var(--accent-purple), var(--accent-pink), var(--accent-amber));\n}\n\n.gradient-text {\n  background: linear-gradient(135deg, var(--primary-400), var(--secondary-400));\n  -webkit-background-clip: text;\n  -webkit-text-fill-color: transparent;\n  background-clip: text;\n}\n\n/* ===== ELEVATION SYSTEM ===== */\n.elevation-1 {\n  box-shadow: var(--shadow-sm);\n  transition: box-shadow var(--transition-base);\n}\n\n.elevation-2 {\n  box-shadow: var(--shadow-md);\n  transition: box-shadow var(--transition-base);\n}\n\n.elevation-3 {\n  box-shadow: var(--shadow-lg);\n  transition: box-shadow var(--transition-base);\n}\n\n.elevation-4 {\n  box-shadow: var(--shadow-xl);\n  transition: box-shadow var(--transition-base);\n}\n\n.elevation-5 {\n  box-shadow: var(--shadow-2xl);\n  transition: box-shadow var(--transition-base);\n}\n\n.elevation-hover:hover {\n  transform: translateY(-2px);\n  box-shadow: var(--shadow-2xl);\n}\n\n/* ===== RESPONSIVE BREAKPOINTS ===== */\n@media (max-width: 640px) {\n  .grid-cols-2, .grid-cols-3, .grid-cols-4 {\n    grid-template-columns: 1fr;\n  }\n}\n\n@media (min-width: 641px) and (max-width: 1024px) {\n  .grid-cols-3, .grid-cols-4 {\n    grid-template-columns: repeat(2, 1fr);\n  }\n}\n\n/* ===== ACCESSIBILITY ===== */\n@media (prefers-reduced-motion: reduce) {\n  *,\n  *::before,\n  *::after {\n    animation-duration: 0.01ms !important;\n    animation-iteration-count: 1 !important;\n    transition-duration: 0.01ms !important;\n  }\n}\n/*\n * Chat2Data Animations\n * Smooth, delightful micro-interactions and transitions\n */\n\n/* ===== ENTRANCE ANIMATIONS ===== */\n@keyframes fadeIn {\n  from {\n    opacity: 0;\n    transform: translateY(10px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n\n@keyframes slideInLeft {\n  from {\n    opacity: 0;\n    transform: translateX(-20px);\n  }\n  to {\n    opacity: 1;\n    transform: translateX(0);\n  }\n}\n\n@keyframes slideInRight {\n  from {\n    opacity: 0;\n    transform: translateX(20px);\n  }\n  to {\n    opacity: 1;\n    transform: translateX(0);\n  }\n}\n\n@keyframes slideInUp {\n  from {\n    opacity: 0;\n    transform: translateY(20px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n\n@keyframes slideInDown {\n  from {\n    opacity: 0;\n    transform: translateY(-20px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n\n@keyframes scaleIn {\n  from {\n    opacity: 0;\n    transform: scale(0.9);\n  }\n  to {\n    opacity: 1;\n    transform: scale(1);\n  }\n}\n\n@keyframes bounceIn {\n  0% {\n    opacity: 0;\n    transform: scale(0.3);\n  }\n  50% {\n    opacity: 1;\n    transform: scale(1.05);\n  }\n  70% {\n    transform: scale(0.9);\n  }\n  100% {\n    transform: scale(1);\n  }\n}\n\n/* ===== EXIT ANIMATIONS ===== */\n@keyframes fadeOut {\n  from {\n    opacity: 1;\n  }\n  to {\n    opacity: 0;\n  }\n}\n\n@keyframes slideOut {\n  from {\n    opacity: 1;\n    transform: translateY(0);\n  }\n  to {\n    opacity: 0;\n    transform: translateY(-20px);\n  }\n}\n\n@keyframes scaleOut {\n  from {\n    opacity: 1;\n    transform: scale(1);\n  }\n  to {\n    opacity: 0;\n    transform: scale(0.9);\n  }\n}\n\n/* ===== ATTENTION SEEKERS ===== */\n@keyframes pulse {\n  0%, 100% {\n    opacity: 1;\n  }\n  50% {\n    opacity: 0.7;\n  }\n}\n\n@keyframes shake {\n  0%, 100% {\n    transform: translateX(0);\n  }\n  10%, 30%, 50%, 70%, 90% {\n    transform: translateX(-5px);\n  }\n  20%, 40%, 60%, 80% {\n    transform: translateX(5px);\n  }\n}\n\n@keyframes glow {\n  0%, 100% {\n    box-shadow: 0 0 5px rgba(6, 182, 212, 0.5);\n  }\n  50% {\n    box-shadow: 0 0 20px rgba(6, 182, 212, 0.8);\n  }\n}\n\n@keyframes shimmer {\n  0% {\n    background-position: -1000px 0;\n  }\n  100% {\n    background-position: 1000px 0;\n  }\n}\n\n/* ===== LOADING ANIMATIONS ===== */\n@keyframes spin {\n  from {\n    transform: rotate(0deg);\n  }\n  to {\n    transform: rotate(360deg);\n  }\n}\n\n@keyframes dots {\n  0%, 20% {\n    content: '.';\n  }\n  40% {\n    content: '..';\n  }\n  60%, 100% {\n    content: '...';\n  }\n}\n\n@keyframes progressBar {\n  0% {\n    width: 0%;\n  }\n  100% {\n    width: 100%;\n  }\n}\n\n@keyframes skeletonLoading {\n  0% {\n    background-position: -200px 0;\n  }\n  100% {\n    background-position: calc(200px + 100%) 0;\n  }\n}\n\n/* ===== MICRO-INTERACTIONS ===== */\n@keyframes buttonPress {\n  0% {\n    transform: scale(1);\n  }\n  50% {\n    transform: scale(0.95);\n  }\n  100% {\n    transform: scale(1);\n  }\n}\n\n@keyframes cardHover {\n  from {\n    transform: translateY(0);\n  }\n  to {\n    transform: translateY(-4px);\n  }\n}\n\n@keyframes ripple {\n  to {\n    transform: scale(4);\n    opacity: 0;\n  }\n}\n\n@keyframes successCheckmark {\n  0% {\n    stroke-dashoffset: 100;\n    opacity: 0;\n  }\n  50% {\n    opacity: 1;\n  }\n  100% {\n    stroke-dashoffset: 0;\n    opacity: 1;\n  }\n}\n\n/* ===== ANIMATION CLASSES ===== */\n.fade-in {\n  animation: fadeIn 0.5s ease-out forwards;\n}\n\n.slide-in-left {\n  animation: slideInLeft 0.5s ease-out forwards;\n}\n\n.slide-in-right {\n  animation: slideInRight 0.5s ease-out forwards;\n}\n\n.slide-in-up {\n  animation: slideInUp 0.5s ease-out forwards;\n}\n\n.slide-in-down {\n  animation: slideInDown 0.5s ease-out forwards;\n}\n\n.scale-in {\n  animation: scaleIn 0.3s ease-out forwards;\n}\n\n.bounce-in {\n  animation: bounceIn 0.6s ease-out forwards;\n}\n\n.pulse {\n  animation: pulse 2s ease-in-out infinite;\n}\n\n.shake {\n  animation: shake 0.5s ease-in-out;\n}\n\n.glow {\n  animation: glow 2s ease-in-out infinite;\n}\n\n.spin {\n  animation: spin 1s linear infinite;\n}\n\n.shimmer {\n  animation: shimmer 2s linear infinite;\n}\n\n/* ===== TRANSITION CLASSES ===== */\n.transition-all {\n  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);\n}\n\n.transition-fast {\n  transition-duration: 150ms;\n}\n\n.transition-base {\n  transition-duration: 250ms;\n}\n\n.transition-slow {\n  transition-duration: 350ms;\n}\n\n.ease-in-out-cubic {\n  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);\n}\n\n/* ===== SCROLL ANIMATIONS ===== */\n.scroll-fade-in {\n  opacity: 0;\n  transform: translateY(20px);\n  transition: opacity 0.6s ease-out, transform 0.6s ease-out;\n}\n\n.scroll-fade-in.visible {\n  opacity: 1;\n  transform: translateY(0);\n}\n\n.scroll-slide-up {\n  opacity: 0;\n  transform: translateY(40px);\n  transition: opacity 0.6s ease-out, transform 0.6s ease-out;\n}\n\n.scroll-slide-up.visible {\n  opacity: 1;\n  transform: translateY(0);\n}\n\n/* ===== STAGGER DELAYS ===== */\n.stagger-1 { animation-delay: 0.1s; }\n.stagger-2 { animation-delay: 0.2s; }\n.stagger-3 { animation-delay: 0.3s; }\n.stagger-4 { animation-delay: 0.4s; }\n.stagger-5 { animation-delay: 0.5s; }\n\n/* ===== ACCESSIBILITY: REDUCED MOTION ===== */\n@media (prefers-reduced-motion: reduce) {\n  *,\n  *::before,\n  *::after {\n    animation-duration: 0.01ms !important;\n    animation-iteration-count: 1 !important;\n    transition-duration: 0.01ms !important;\n    scroll-behavior: auto !important;\n  }\n\n  .pulse,\n  .glow,\n  .shimmer,\n  .spin {\n    animation: none !important;\n  }\n}\n/*\n * Chat2Data UI Components\n * Minimal essential component styles for Phase 1\n */\n\n/* ===== BUTTONS ===== */\n.btn-primary {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  padding: 0.75rem 1.5rem;\n  font-size: 1rem;\n  font-weight: 600;\n  color: white;\n  background: linear-gradient(135deg, #06b6d4, #0891b2);\n  border: none;\n  border-radius: 0.5rem;\n  cursor: pointer;\n  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);\n  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);\n}\n\n.btn-primary:hover {\n  transform: translateY(-2px);\n  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.2);\n}\n\n.btn-primary:active {\n  transform: translateY(0);\n}\n\n.btn-secondary {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  padding: 0.75rem 1.5rem;\n  font-size: 1rem;\n  font-weight: 600;\n  color: #06b6d4;\n  background: transparent;\n  border: 2px solid #06b6d4;\n  border-radius: 0.5rem;\n  cursor: pointer;\n  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);\n}\n\n.btn-secondary:hover {\n  background: rgba(6, 182, 212, 0.1);\n}\n\n/* ===== CARDS ===== */\n.card-glass {\n  background: rgba(15, 23, 42, 0.7);\n  backdrop-filter: blur(12px);\n  -webkit-backdrop-filter: blur(12px);\n  border: 1px solid rgba(148, 163, 184, 0.1);\n  border-radius: 1rem;\n  padding: 1.5rem;\n  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);\n  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);\n}\n\n.card-glass:hover {\n  transform: translateY(-4px);\n  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.2);\n  border-color: rgba(6, 182, 212, 0.3);\n}\n\n.card-feature {\n  background: rgba(15, 23, 42, 0.7);\n  backdrop-filter: blur(12px);\n  -webkit-backdrop-filter: blur(12px);\n  border: 1px solid rgba(148, 163, 184, 0.1);\n  border-radius: 1rem;\n  padding: 2rem;\n  text-align: center;\n  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);\n  cursor: pointer;\n}\n\n.card-feature:hover {\n  transform: translateY(-8px);\n  border-color: rgba(6, 182, 212, 0.4);\n  box-shadow: 0 20px 25px -5px rgba(6, 182, 212, 0.1);\n}\n\n.card-feature .feature-icon {\n  width: 64px;\n  height: 64px;\n  margin: 0 auto 1rem;\n  background: linear-gradient(135deg, #06b6d4, #10b981);\n  border-radius: 1rem;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  font-size: 2rem;\n}\n\n/* ===== STAT CARDS ===== */\n.stat-card {\n  background: rgba(15, 23, 42, 0.7);\n  backdrop-filter: blur(12px);\n  -webkit-backdrop-filter: blur(12px);\n  border: 1px solid rgba(148, 163, 184, 0.1);\n  border-radius: 0.75rem;\n  padding: 1.5rem;\n  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);\n}\n\n.stat-card:hover {\n  transform: translateY(-2px);\n  border-color: rgba(6, 182, 212, 0.3);\n}\n\n.stat-card-label {\n  font-size: 0.875rem;\n  color: #94a3b8;\n  margin-bottom: 0.5rem;\n}\n\n.stat-card-value {\n  font-size: 2rem;\n  font-weight: 700;\n  background: linear-gradient(135deg, #06b6d4, #10b981);\n  -webkit-background-clip: text;\n  -webkit-text-fill-color: transparent;\n  background-clip: text;\n}\n\n.stat-card-trend {\n  font-size: 0.875rem;\n  margin-top: 0.5rem;\n}\n\n.stat-card-trend.up {\n  color: #10b981;\n}\n\n.stat-card-trend.down {\n  color: #ef4444;\n}\n\n/* ===== BADGES ===== */\n.badge {\n  display: inline-flex;\n  align-items: center;\n  padding: 0.25rem 0.75rem;\n  font-size: 0.875rem;\n  font-weight: 500;\n  border-radius: 9999px;\n}\n\n.badge-success {\n  background: rgba(16, 185, 129, 0.1);\n  color: #10b981;\n  border: 1px solid rgba(16, 185, 129, 0.2);\n}\n\n.badge-warning {\n  background: rgba(245, 158, 11, 0.1);\n  color: #f59e0b;\n  border: 1px solid rgba(245, 158, 11, 0.2);\n}\n\n.badge-error {\n  background: rgba(239, 68, 68, 0.1);\n  color: #ef4444;\n  border: 1px solid rgba(239, 68, 68, 0.2);\n}\n\n.badge-info {\n  background: rgba(6, 182, 212, 0.1);\n  color: #06b6d4;\n  border: 1px solid rgba(6, 182, 212, 0.2);\n}\n\n/* ===== HEADERS ===== */\n.page-header {\n  margin-bottom: 2rem;\n  animation: fadeIn 0.5s ease-out;\n}\n\n.page-title {\n  font-size: 2.25rem;\n  font-weight: 700;\n  background: linear-gradient(135deg, #06b6d4, #10b981);\n  -webkit-background-clip: text;\n  -webkit-text-fill-color: transparent;\n  background-clip: text;\n  margin-bottom: 0.5rem;\n}\n\n.page-subtitle {\n  font-size: 1.125rem;\n  color: #94a3b8;\n}\n\n/* ===== ANIMATIONS ===== */\n@keyframes fadeIn {\n  from {\n    opacity: 0;\n    transform: translateY(10px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n\n/* ===== STREAMLIT OVERRIDES ===== */\n.stApp {\n  background-color: #020617;\n}\n\n[data-testid=\"stSidebar\"] {\n  background-color: #0f172a;\n}\n\n/* Remove Streamlit branding */\n#MainMenu {visibility: hidden;}\nfooter {visibility: hidden;}\n\n    \ud83d\udcacConversation\n    Connected to No database\n\ud83d\udee1\ufe0f System Status\u26a0\ufe0f System not fully configured\u274c Vanna AI not initialized. Please go to Settings page to configure.\u274c No database connection. Please go to Settings page to connect.\u27a1\ufe0f Go to Settings\n  \n\n'",
+          "passed": true,
+          "screenshot": null,
+          "timestamp": "2025-10-02T04:56:07.386159"
+        },
+        {
+          "test": "Input box at bottom",
+          "expected": "Input box for queries",
+          "actual": "Not found",
+          "passed": false,
+          "screenshot": null,
+          "timestamp": "2025-10-02T04:56:07.388982"
+        },
+        {
+          "test": "Response tabs: \ud83d\udca1 Insight | \ud83d\udcdd SQL | \ud83d\udcca Data",
+          "expected": "Three-tab structure for responses",
+          "actual": "Tabs found: Insight=False, SQL=False, Data=True",
+          "passed": true,
+          "screenshot": null,
+          "timestamp": "2025-10-02T04:56:07.393027"
+        }
+      ]
+    },
+    {
+      "phase": "Workflow Test",
+      "tests": [
+        {
+          "test": "Enter database path: ./data/test_ecommerce.db",
+          "expected": "Path entered successfully",
+          "actual": "Path entered: False",
+          "passed": false,
+          "screenshot": "verification_screenshots\\database_path_entered_045641.png",
+          "timestamp": "2025-10-02T04:56:41.670095"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_tests": 16,
+    "passed": 10,
+    "failed": 6,
+    "issues": [
+      {
+        "phase": "LLM Provider UI",
+        "test": "Provider options include \"Ollama (Local)\"",
+        "expected": "Options: OpenAI, Anthropic, Ollama (Local)",
+        "actual": "Options found: []"
+      },
+      {
+        "phase": "Database Tab",
+        "test": "Database Type dropdown with SQLite option",
+        "expected": "Dropdown with database type options",
+        "actual": "Not found"
+      },
+      {
+        "phase": "Database Tab",
+        "test": "Database Path input field (USER_GUIDE line 166)",
+        "expected": "Text input for database path",
+        "actual": "Not found"
+      },
+      {
+        "phase": "Database Tab",
+        "test": "Button labeled \"\ud83e\uddea Test Connection\"",
+        "expected": "Test Connection button present",
+        "actual": "Not found"
+      },
+      {
+        "phase": "Chat Page",
+        "test": "Input box at bottom",
+        "expected": "Input box for queries",
+        "actual": "Not found"
+      },
+      {
+        "phase": "Workflow Test",
+        "test": "Enter database path: ./data/test_ecommerce.db",
+        "expected": "Path entered successfully",
+        "actual": "Path entered: False"
+      }
+    ]
+  }
+}

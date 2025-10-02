@@ -1,0 +1,93 @@
+
+================================================================================
+USER_GUIDE.md VERIFICATION
+Testing all instructions against actual application
+================================================================================
+
+================================================================================
+PHASE 1: NAVIGATION TO SETTINGS
+================================================================================
+✅ App loads at http://localhost:8502
+✅ Sidebar menu visible (left side)
+✅ Settings menu item labeled "⚙️ Settings"
+✅ Clicking Settings navigates to Settings page
+
+================================================================================
+PHASE 2: LLM PROVIDER TAB
+================================================================================
+✅ Tab labeled "🤖 LLM Provider" at top
+✅ Provider dropdown (Field 1: Select Provider)
+❌ Provider options include "Ollama (Local)"
+   Expected: Options: OpenAI, Anthropic, Ollama (Local)
+   Actual: Options found: []
+
+================================================================================
+PHASE 3: DATABASE TAB
+================================================================================
+✅ Tab labeled "🗄️ Database"
+❌ Database Type dropdown with SQLite option
+   Expected: Dropdown with database type options
+   Actual: Not found
+❌ Database Path input field (USER_GUIDE line 166)
+   Expected: Text input for database path
+   Actual: Not found
+❌ Button labeled "🧪 Test Connection"
+   Expected: Test Connection button present
+   Actual: Not found
+
+================================================================================
+PHASE 4: CHAT PAGE
+================================================================================
+✅ Menu item "💬 Chat" or "💬 Conversation"
+✅ Top bar shows "Connected to SQLite: [path]"
+❌ Input box at bottom
+   Expected: Input box for queries
+   Actual: Not found
+✅ Response tabs: 💡 Insight | 📝 SQL | 📊 Data
+
+================================================================================
+PHASE 5: ACTUAL WORKFLOW TEST
+================================================================================
+❌ Enter database path: ./data/test_ecommerce.db
+   Expected: Path entered successfully
+   Actual: Path entered: False
+
+================================================================================
+Verification complete! Browser will stay open for 10 seconds...
+================================================================================
+
+📄 Results saved to: USER_GUIDE_VERIFICATION_RESULTS.json
+
+================================================================================
+VERIFICATION SUMMARY
+================================================================================
+Total Tests: 16
+✅ Passed: 10
+❌ Failed: 6
+Success Rate: 62.5%
+
+⚠️  6 Issues Found:
+
+1. [LLM Provider UI] Provider options include "Ollama (Local)"
+   Expected: Options: OpenAI, Anthropic, Ollama (Local)
+   Actual: Options found: []
+
+2. [Database Tab] Database Type dropdown with SQLite option
+   Expected: Dropdown with database type options
+   Actual: Not found
+
+3. [Database Tab] Database Path input field (USER_GUIDE line 166)
+   Expected: Text input for database path
+   Actual: Not found
+
+4. [Database Tab] Button labeled "🧪 Test Connection"
+   Expected: Test Connection button present
+   Actual: Not found
+
+5. [Chat Page] Input box at bottom
+   Expected: Input box for queries
+   Actual: Not found
+
+6. [Workflow Test] Enter database path: ./data/test_ecommerce.db
+   Expected: Path entered successfully
+   Actual: Path entered: False

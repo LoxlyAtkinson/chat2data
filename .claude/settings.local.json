@@ -29,7 +29,13 @@
       "Bash(git commit:*)",
       "Bash(git push:*)",
       "Bash(git reset:*)",
-      "Bash(git remote remove:*)"
+      "Bash(git remote remove:*)",
+      "Bash(gh repo delete:*)",
+      "Bash(git remote add:*)",
+      "Bash(claude mcp:*)",
+      "Bash(npx:*)",
+      "Bash(tee:*)",
+      "Bash(del nul)"
     ],
     "deny": [],
     "ask": []
